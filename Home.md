@@ -4,4 +4,4 @@ Welcome to the **Programming Solutions Universe** wiki! 🚀
 
 This wiki provides comprehensive documentation for the repository containing 89+ programming challenges solved in 17+ programming languages.
 
-Find it at [programs/wiki](/wiki)
+Find it at [programs/wiki](github.com/DibyajyotiBiswal57/programs/tree/main/wiki)
